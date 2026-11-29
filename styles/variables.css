@@ -1,4 +1,20 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+/* Базовая палитра тёмной темы */
+:root {
+  color-scheme: dark;
+  --page-background: #000028;
+  --page-background-image: url("../images/cover-image-dark.png");
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --accent-text-color: #000028;
+  --title-color: #db00ff;
+  --decorated-title-color: #000028;
+  --decorated-title-background: #ff0070;
+  --button-border-color: #ff0070;
+  --button-hover-color: rgb(255 0 112 / 0.4);
+  --focus-color: #ff0070;
+  --record-display: block;
+  --page-padding: 10px;
+  --section-gap: 50px;
+  --content-gap: 20px;
+  --font-family: "IBM Plex Mono", monospace;
+}
